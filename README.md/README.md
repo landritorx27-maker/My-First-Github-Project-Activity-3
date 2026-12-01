@@ -11,3 +11,5 @@ My unang GitHub proyekto using Git at GitHub. Ang simple webpage.
 ## Author
 Rian Landrito
 
+## My Learning Experience
+I learned how create repository.
